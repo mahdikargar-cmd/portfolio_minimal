@@ -4,48 +4,138 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="246a8c1c-5eff-4446-98c1-eefc336f81a3" name="Changes" comment="" />
+    <list default="true" id="92461071-fe0b-43f8-be30-3f4457a84089" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/next.config.mjs" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.mjs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1,
-  "fromUser": false
-}]]></component>
-  <component name="ProjectId" id="3NB1tPm7E6hIkqyVnh7DEsW1cEq" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.39548128070293" />
+      <entry key="MS500" value="3.5400129172882617" />
+      <entry key="S2" value="7.081668785003293" />
+      <entry key="S5" value="8.639717619960628" />
+      <entry key="S10" value="9.28201012210333" />
+      <entry key="S30" value="9.75164329120776" />
+      <entry key="S60" value="9.874652302925293" />
+      <entry key="M2" value="9.937030641687807" />
+      <entry key="M5" value="9.974740923771321" />
+      <entry key="M10" value="9.987358538675547" />
+      <entry key="M15" value="9.991569706960734" />
+      <entry key="M30" value="9.995783526763082" />
+      <entry key="H1" value="9.997891431582325" />
+      <entry key="H2" value="9.998945632826363" />
+      <entry key="H4" value="9.99947279567011" />
+      <entry key="D1" value="9.999912129730541" />
+      <entry key="W1" value="9.999987447033805" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3531460197880605" />
+      <entry key="MS500" value="3.5019370379022323" />
+      <entry key="S2" value="7.0492951216364075" />
+      <entry key="S5" value="8.622268140400855" />
+      <entry key="S10" value="9.27233726108763" />
+      <entry key="S30" value="9.74818591372886" />
+      <entry key="S60" value="9.872892960640177" />
+      <entry key="M2" value="9.936143188655238" />
+      <entry key="M5" value="9.974384059532012" />
+      <entry key="M10" value="9.987179791428513" />
+      <entry key="M15" value="9.991450472005232" />
+      <entry key="M30" value="9.995723874199271" />
+      <entry key="H1" value="9.997861596524402" />
+      <entry key="H2" value="9.998930713102839" />
+      <entry key="H4" value="9.999465335259634" />
+      <entry key="D1" value="9.99991088625258" />
+      <entry key="W1" value="9.999987269392228" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="312XXq3O9t7YQC26XLtomTK8TKV" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "js.debugger.nextJs.config.created.client": "true",
-    "js.debugger.nextJs.config.created.server": "true",
-    "last_opened_file_path": "C:/Users/Mahdi/Downloads/New folder/portfolio-final/public/files",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Mahdi/OneDrive/اسناد/GitHub/portfolio_minimal&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;npm.build.executor&quot;: &quot;Run&quot;,
+    &quot;npm.dev.executor&quot;: &quot;Run&quot;,
+    &quot;npm.install.executor&quot;: &quot;Run&quot;,
+    &quot;npm.start.executor&quot;: &quot;Run&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\Mahdi\Downloads\New folder\portfolio-final\public\files" />
+      <recent name="F:\rastchin\portfolio-sam\portfolio\src\img" />
     </key>
   </component>
-  <component name="RunManager" selected="npm.Next.js: server-side">
+  <component name="RunManager" selected="npm.dev">
     <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
       <method v="2" />
     </configuration>
-    <configuration name="Next.js: server-side" type="js.build_tools.npm">
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
       <command value="run" />
       <scripts>
@@ -55,6 +145,23 @@
       <envs />
       <method v="2" />
     </configuration>
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.dev" />
+        <item itemvalue="npm.build" />
+        <item itemvalue="npm.start" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -63,14 +170,23 @@
       </set>
     </attachedChunks>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="246a8c1c-5eff-4446-98c1-eefc336f81a3" name="Changes" comment="" />
-      <created>1796705860621</created>
+      <changelist id="92461071-fe0b-43f8-be30-3f4457a84089" name="Changes" comment="" />
+      <created>1754723183679</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1796705860621</updated>
-      <workItem from="1796705861687" duration="313000" />
+      <updated>1754723183679</updated>
+      <workItem from="1754723184832" duration="14819000" />
+      <workItem from="1754804112265" duration="3895000" />
+      <workItem from="1755269418685" duration="369000" />
+      <workItem from="1755321505317" duration="1701000" />
+      <workItem from="1755333433872" duration="244000" />
+      <workItem from="1755426858557" duration="1091000" />
+      <workItem from="1755427973784" duration="368000" />
+      <workItem from="1796704064774" duration="1793000" />
+      <workItem from="1796706177879" duration="1007000" />
     </task>
     <servers />
   </component>
